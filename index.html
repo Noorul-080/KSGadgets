@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KS Gadgets | Smart Gadgets at Best Prices</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <div class="header-top">
+
+        <div class="logo">
+            <span>KS</span> GADGETS
+        </div>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for gadgets, electronics..."
+            >
+            <button onclick="searchProducts()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="header-actions">
+
+            <button class="icon-btn" onclick="openWishlist()">
+                <i class="fa-regular fa-heart"></i>
+                <span>Wishlist</span>
+                <b id="wishlistCount">0</b>
+            </button>
+
+            <button class="icon-btn" onclick="openCart()">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Cart</span>
+                <b id="cartCount">0</b>
+            </button>
+
+        </div>
+
+    </div>
+
+    <nav class="navbar">
+
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#best-sellers">Best Sellers</a>
+        <a href="#offers">Offers</a>
+        <a href="#new-arrivals">New Arrivals</a>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">
+            NEW COLLECTION 2026
+        </span>
+
+        <h1>
+            Smart Gadgets.<br>
+            <strong>Better Life.</strong>
+        </h1>
+
+        <p>
+            Discover trending gadgets, electronics and accessories
+            at amazing prices.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#best-sellers" class="primary-btn">
+                Shop Now
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#categories" class="secondary-btn">
+                Explore Categories
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-product">
+
+        <div class="discount-badge">
+            UP TO<br>
+            <strong>50% OFF</strong>
+        </div>
+
+        <img
+            src="https://images.unsplash.com/photo-1594736797933-d0e501ba2fe3?auto=format&fit=crop&w=900&q=80"
+            alt="Remote Car"
+        >
+
+    </div>
+
+</section>
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="features">
+
+    <div class="feature">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div>
+            <h3>Fast Delivery</h3>
+            <p>Quick delivery across India</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div>
+            <h3>Secure Shopping</h3>
+            <p>100% secure payments</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <i class="fa-solid fa-rotate-left"></i>
+        <div>
+            <h3>Easy Returns</h3>
+            <p>7 day easy returns</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <i class="fa-solid fa-headset"></i>
+        <div>
+            <h3>24/7 Support</h3>
+            <p>We're here to help</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="section" id="categories">
+
+    <div class="section-heading">
+
+        <div>
+            <span>SHOP BY</span>
+            <h2>Categories</h2>
+        </div>
+
+        <a href="#best-sellers">
+            View All
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+    <div class="categories">
+
+        <div class="category-card" onclick="filterCategory('Electronics')">
+            <div class="category-icon">
+                <i class="fa-solid fa-mobile-screen"></i>
+            </div>
+            <h3>Electronics</h3>
+            <p>120+ Products</p>
+        </div>
+
+        <div class="category-card" onclick="filterCategory('Gaming')">
+            <div class="category-icon">
+                <i class="fa-solid fa-gamepad"></i>
+            </div>
+            <h3>Gaming</h3>
+            <p>80+ Products</p>
+        </div>
+
+        <div class="category-card" onclick="filterCategory('Accessories')">
+            <div class="category-icon">
+                <i class="fa-solid fa-headphones"></i>
+            </div>
+            <h3>Accessories</h3>
+            <p>150+ Products</p>
+        </div>
+
+        <div class="category-card" onclick="filterCategory('Smart Home')">
+            <div class="category-icon">
+                <i class="fa-solid fa-house-signal"></i>
+            </div>
+            <h3>Smart Home</h3>
+            <p>60+ Products</p>
+        </div>
+
+        <div class="category-card" onclick="filterCategory('Toys')">
+            <div class="category-icon">
+                <i class="fa-solid fa-car"></i>
+            </div>
+            <h3>Toys & RC</h3>
+            <p>90+ Products</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BEST SELLERS ================= -->
+
+<section class="section" id="best-sellers">
+
+    <div class="section-heading">
+
+        <div>
+            <span>TRENDING NOW</span>
+            <h2>Best Sellers</h2>
+        </div>
+
+        <div class="sort-area">
+
+            <select id="sortProducts" onchange="sortProducts()">
+                <option value="default">Sort By</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="rating">Top Rated</option>
+            </select>
+
+        </div>
+
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+    </div>
+
+</section>
+
+
+<!-- ================= OFFER ================= -->
+
+<section class="offer" id="offers">
+
+    <div>
+
+        <span>LIMITED TIME OFFER</span>
+
+        <h2>
+            Get Extra <strong>10% OFF</strong>
+        </h2>
+
+        <p>
+            Use coupon code <b>KSGADGETS10</b> at checkout.
+        </p>
+
+        <button onclick="copyCoupon()">
+            Copy Coupon
+        </button>
+
+    </div>
+
+    <div class="offer-icon">
+        <i class="fa-solid fa-gift"></i>
+    </div>
+
+</section>
+
+
+<!-- ================= NEW ARRIVALS ================= -->
+
+<section class="section" id="new-arrivals">
+
+    <div class="section-heading">
+
+        <div>
+            <span>JUST ARRIVED</span>
+            <h2>New Arrivals</h2>
+        </div>
+
+    </div>
+
+    <div class="products-grid" id="newProductsGrid">
+    </div>
+
+</section>
+
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <div>
+
+        <span>STAY UPDATED</span>
+
+        <h2>
+            Get the latest gadget deals
+        </h2>
+
+        <p>
+            Subscribe and receive exclusive offers directly in your inbox.
+        </p>
+
+    </div>
+
+    <form onsubmit="subscribeNewsletter(event)">
+
+        <input
+            type="email"
+            id="emailInput"
+            placeholder="Enter your email"
+            required
+        >
+
+        <button type="submit">
+            Subscribe
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+
+            <div class="logo">
+                <span>KS</span> GADGETS
+            </div>
+
+            <p>
+                Your destination for trending gadgets,
+                electronics and smart accessories.
+            </p>
+
+            <div class="socials">
+
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#best-sellers" onclick="event.preventDefault(); document.getElementById('best-sellers').scrollIntoView({behavior:'smooth'}); history.replaceState(null,'',window.location.pathname);">Best Sellers</a>
+
+            <a href="#offers">Offers</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Customer Service</h3>
+
+            <a href="#">Contact Us</a>
+            <a href="#">Shipping Policy</a>
+            <a href="#">Return Policy</a>
+            <a href="#">Privacy Policy</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                support@ksgadgets.in
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                +91 98765 43210
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                Tamil Nadu, India
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+        © 2026 KS Gadgets. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<!-- ================= CART SIDEBAR ================= -->
+
+<div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+<div class="side-panel" id="cartPanel">
+
+    <div class="panel-header">
+
+        <h2>Your Cart</h2>
+
+        <button onclick="closeCart()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+    <div id="cartItems" class="panel-content"></div>
+
+    <div class="cart-bottom">
+
+        <div class="total-row">
+            <span>Total</span>
+            <strong id="cartTotal">₹0</strong>
+        </div>
+
+        <button class="checkout-btn" onclick="checkout()">
+            Proceed to Checkout
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= WISHLIST ================= -->
+
+<div class="side-panel" id="wishlistPanel">
+
+    <div class="panel-header">
+
+        <h2>Wishlist</h2>
+
+        <button onclick="closeWishlist()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+    <div id="wishlistItems" class="panel-content"></div>
+
+</div>
+
+
+<!-- ================= PRODUCT MODAL ================= -->
+
+<div class="modal" id="productModal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" onclick="closeProductModal()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div id="productDetails"></div>
+
+    </div>
+
+</div>
+
+
+<div id="toast"></div>
+
+
+<h1>live server</h1>
+<script src="script.js"></script>
+
+
+</body>
+</html>
